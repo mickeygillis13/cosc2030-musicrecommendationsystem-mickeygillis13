@@ -33,6 +33,10 @@ void MusicRecommendationSystem::addRecommendation(int fromSongIndex, int toSongI
 
 void MusicRecommendationSystem::displaySongs() const {
     // Display deatils of all songs in song library 
+    cout << "Song Library:\n";
+    for (size_t i = 0; i < songLibrary.size(); i++) {
+        songLibrary[i].display();
+    }
 }
 
 void MusicRecommendationSystem::displayRecommendations() const {
