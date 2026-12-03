@@ -88,4 +88,8 @@ void MusicRecommendationSystem::createPlaylist(const string& startSongName) cons
 
     // TODO: Replace this section with code to display the playlist
     // Hint: Use a loop to iterate through `playlist` and call the `displaySimple` method for each song.
+    cout << "Generated Playlist:\n";
+    for (int index = 0; index < playlist.size(); ++index) {
+        songLibrary[playlist[index]].displaySimple();
+    }
 }
