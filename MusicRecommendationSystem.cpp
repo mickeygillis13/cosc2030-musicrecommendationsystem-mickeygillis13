@@ -78,6 +78,12 @@ void MusicRecommendationSystem::createPlaylist(const string& startSongName) cons
 
         // TODO: Add logic to enqueue unvisited recommended songs
         // Hint: Use the `graph` adjacency matrix and the `visited` vector.
+        for (size_t i = 0; i < graph[current].size(); ++i) {
+            if (graph[current][i] == 1 && !visited[i]) {
+                toExplore.push(i);
+                visited[i] = true;
+            }
+        }
     }
 
     // TODO: Replace this section with code to display the playlist
