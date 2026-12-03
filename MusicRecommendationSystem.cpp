@@ -8,13 +8,14 @@ MusicRecommendationSystem::MusicRecommendationSystem() {
 
 void MusicRecommendationSystem::addSong(const Song& song) {
     // TODO: Add the song to the library
-
-    // TODO: Add a row/column to the adjacency matrix for the new song    
+    songLibrary.push_back(song);    
     
     // Update the existing rows (edges to the new song)
     for (auto& row : graph) {
         row.push_back(0);  // Add a new column (for the new song)
     }
+    // TODO: Add a row/column to the adjacency matrix for the new song
+    graph.push_back(vector<int>(songLibrary.size(), 0)); 
 }
 
 void MusicRecommendationSystem::addRecommendation(int fromSongIndex, int toSongIndex) {
