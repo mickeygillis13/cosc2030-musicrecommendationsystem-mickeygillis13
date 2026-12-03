@@ -25,6 +25,7 @@ void MusicRecommendationSystem::addRecommendation(int fromSongIndex, int toSongI
             throw out_of_range("Vertex index out of bounds.");
         }
         // TODO: Add the edge to the graph (directed)
+        graph[fromSongIndex][toSongIndex] = 1;
     } catch (const out_of_range& e) {
         cout << "Error: " << e.what() << endl;
     }
@@ -37,6 +38,12 @@ void MusicRecommendationSystem::displaySongs() const {
 void MusicRecommendationSystem::displayRecommendations() const {
     cout << "Recommendation Graph (Adjacency Matrix):\n";
     // Display all values of adjacency matrix
+    for (size_t i = 0; i < graph.size(); i++) {
+        for (size_t j = 0; j < graph[i].size(); j++) {
+            cout << graph[i][j] << " ";
+        }
+        cout << endl;
+    }
 }
 
 void MusicRecommendationSystem::createPlaylist(const string& startSongName) const {
