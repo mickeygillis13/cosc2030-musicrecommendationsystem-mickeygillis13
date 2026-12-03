@@ -37,4 +37,12 @@ g++ main.cpp MusicRecommendationSystem.cpp Song.cpp Artist.cpp -o musicRecommend
 ./musicRecommendationSystem
 
 
-# Reflection Questions (see week 14 slides - type your answers below)
+# Reflection Questions (see week 14 slides - type your answers below)\
+1. BFS becasue we use a queue for this program in create playlist. Stairway to Heavan comes right after Bohemian, before the songs Bohemian recommends, so it finishes one layer deeper before going deeper
+2. A matrix would be very inefficent, because it would grow quadratically, with most of them being 0's. An adjacency list would be better becasue it only stores the recommendations tat actually matter
+3. BFS is better for staying close to a similar song's vibe, DFS is better for going down one specific niche, but can get off topic from the starting song.
+4. Instead of 0 and 1, the graph could store a score, where a skip lowers it and a "like" would raise it. Higher scored songs would come first.
+5. Three examples
+    1. Spotify uses a graph that connects audiobooks and podcasts people listen to together: [Source](https://arxiv.org/abs/2403.05185)
+    2. Netflix uses user-by-movie data: [Source](https://www.predictiveanalyticsworld.com/machinelearningtimes/blueprints-for-recommender-system-architectures-10th-anniversary-edition/12879/)
+    3. Pandora scores song using a bunch of musical traits, recommending songs with similar scores: [Source](https://www.pandora.com/about/mgp)
