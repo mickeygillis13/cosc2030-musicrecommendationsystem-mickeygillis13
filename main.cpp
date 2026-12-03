@@ -37,12 +37,17 @@ int main() {
 
     // Add recommendations (linked by song IDs)
     system.addRecommendation(0, 1); // "Hey Jude" -> "Bohemian Rhapsody"
+    system.addRecommendation(0, 4); // "Hey Jude" -> "Stairway to Heaven"
     system.addRecommendation(1, 2); // "Bohemian Rhapsody" -> "Rolling in the Deep"
     system.addRecommendation(2, 5); // "Rolling in the Deep" -> "Someone Like You"
     system.addRecommendation(3, 2); // "Shake It Off" -> "Rolling in the Deep"
     system.addRecommendation(4, 1); // "Stairway to Heaven" -> "Bohemian Rhapsody"
     system.addRecommendation(1, 6); // "Bohemian Rhapsody" -> "We Will Rock You"
+    system.addRecommendation(5, 7); // "Someone Like You" -> "Yesterday"
     system.addRecommendation(7, 0); // "Yesterday" -> "Hey Jude"
+
+
+
 
     // Display the songs
     cout << "Song Library:\n";
